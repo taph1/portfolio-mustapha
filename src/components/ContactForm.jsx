@@ -101,16 +101,16 @@ export default function ContactForm() {
 
       {/* Form uses mailto - no warning needed */}
       
-      {status === 'loading' && <p className="opacity-70">Sending...</p>}
-      {status === 'success' && <p className="text-green-500">Message sent. Thank you!</p>}
+      {status === 'loading' && <p className="opacity-70">{t('sending')}</p>}
+      {status === 'success' && <p className="text-green-500">{t('sent')}</p>}
       {status === 'mailto' && (
         <p className="text-blue-500">
-          ✓ Opening your email client... If it doesn't open, please email: actionsatis@gmail.com
+          {t('mailOpening')} actionsatis@gmail.com
         </p>
       )}
       {status === 'error' && (
         <div className="text-red-500">
-          <p>Unable to open email client. Please contact me directly at:</p>
+          <p>{t('sendError')}</p>
           <a href="mailto:actionsatis@gmail.com" className="underline">actionsatis@gmail.com</a>
         </div>
       )}

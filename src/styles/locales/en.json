@@ -1,16 +1,40 @@
 {
-  "nav": { "about": "About", "skills": "Skills", "projects": "Projects", "contact": "Contact" },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
   "title": "Mustapha Jarjue",
-  "jobTitle": "Full-Stack Developer • Backend with Node.js / JavaScript",
-  "aboutText": "I am a full-stack developer trained in a full-stack course where I built and deployed real projects on Render. I am currently expanding my backend skills by learning Java and Spring Boot. ",
-  "skillsList": ["JavaScript", "Node.js / Express", "REST APIs", "MySQL / PHP / SUPABASE", "HTML / CSS", "GitHub", "Java (Learning)", "Spring Boot (Learning)", "Docker", "React"],
+  "jobTitle": "Junior Full-Stack Developer • Node.js, Express and React",
+  "aboutText": "I am a junior full-stack developer in Barcelona. I trained in web and app development at Grup CIEF and did my internship building a website for a bookshop. I have built and deployed projects with Node.js, Express and React, and I am still learning, now with Java and Spring Boot. I speak Spanish, Catalan, English, French, Arabic, Mandinka and Wolof.",
+  "skillsList": [
+    "JavaScript",
+    "Node.js / Express",
+    "REST APIs",
+    "MySQL / PHP / Supabase",
+    "HTML / CSS",
+    "Git / GitHub",
+    "Java (Learning)",
+    "Spring Boot (Learning)",
+    "Docker",
+    "React"
+  ],
   "projectsLabel": "Projects",
   "contactLabel": "Contact",
-  "project1Desc": "Full-stack web application built with Node.js, Express, and EJS templates. A travel booking website that displays destinations with prices and images. Deployed on Render.",
-  "project2Desc": "Interactive JavaScript game demonstrating logic, event handling and interactive design. Deployed on Render.",
-  "soon": "More projects coming soon…",
   "name": "Name",
   "message": "Message",
   "send": "Send",
-  "downloadCV": "Download CV"
+  "downloadCV": "Download CV",
+  "demoNote": "The demos run on free hosting, so the first load can take up to a minute.",
+  "viewDemo": "Live demo",
+  "viewCode": "View code",
+  "cvFile": "/cv-en.pdf",
+  "sending": "Sending…",
+  "sent": "Message sent. Thank you!",
+  "mailOpening": "Opening your email app… If it does not open, write to me at:",
+  "sendError": "The message could not be sent. Please write to me at:",
+  "language": "Language",
+  "light": "Light",
+  "dark": "Dark"
 }

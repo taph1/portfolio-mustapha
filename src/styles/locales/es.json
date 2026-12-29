@@ -1,16 +1,40 @@
 {
-  "nav": { "about": "Sobre mí", "skills": "Habilidades", "projects": "Proyectos", "contact": "Contacto" },
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
   "title": "Mustapha Jarjue",
-  "jobTitle": "Desarrollador Full-Stack • Backend con Node.js / JavaScript",
-  "aboutText": "Soy un desarrollador full-stack formado en un curso Full-Stack donde construí y desplegué proyectos reales en Render. Actualmente amplío mis conocimientos aprendiendo Java y Spring Boot.",
-  "skillsList": ["JavaScript", "Node.js / Express", "APIs REST", "MySQL / PHP / SUPABASE", "HTML / CSS", "GitHub", "Java (Aprendiendo)", "Spring Boot (Aprendiendo)", "Docker", "React"],
+  "jobTitle": "Desarrollador Full-Stack Junior • Node.js, Express y React",
+  "aboutText": "Soy desarrollador full-stack junior en Barcelona. Me formé en desarrollo web y app en Grup CIEF e hice las prácticas creando la web de una librería. He construido y desplegado proyectos con Node.js, Express y React, y sigo ampliando mis conocimientos con Java y Spring Boot. Hablo español, catalán, inglés, francés, árabe, mandinga y wolof.",
+  "skillsList": [
+    "JavaScript",
+    "Node.js / Express",
+    "APIs REST",
+    "MySQL / PHP / Supabase",
+    "HTML / CSS",
+    "Git / GitHub",
+    "Java (Aprendiendo)",
+    "Spring Boot (Aprendiendo)",
+    "Docker",
+    "React"
+  ],
   "projectsLabel": "Proyectos",
   "contactLabel": "Contacto",
-  "project1Desc": "Aplicación web full-stack desarrollada con Node.js, Express y plantillas EJS. Sitio web de reservas de viajes que muestra destinos con precios e imágenes. Desplegada en Render.",
-  "project2Desc": "Juego interactivo desarrollado en JavaScript que demuestra manejo de lógica, eventos y diseño de interacción. Desplegado en Render.",
-  "soon": "Pronto añadiré más proyectos aquí…",
   "name": "Nombre",
   "message": "Mensaje",
   "send": "Enviar",
-  "downloadCV": "Descargar CV"
+  "downloadCV": "Descargar CV",
+  "demoNote": "Las demos usan un alojamiento gratuito: la primera carga puede tardar hasta un minuto.",
+  "viewDemo": "Ver demo",
+  "viewCode": "Ver código",
+  "cvFile": "/cv.pdf",
+  "sending": "Enviando…",
+  "sent": "Mensaje enviado. ¡Gracias!",
+  "mailOpening": "Abriendo tu programa de correo… Si no se abre, escríbeme a:",
+  "sendError": "No se ha podido enviar el mensaje. Escríbeme a:",
+  "language": "Idioma",
+  "light": "Claro",
+  "dark": "Oscuro"
 }
