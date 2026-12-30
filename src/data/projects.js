@@ -19,7 +19,7 @@ const projects = [
     title: 'Express Travels',
     image: '/projects/express-travels.webp',
     tech: ['Node.js', 'Express', 'EJS'],
-    demo: 'https://express-travels.onrender.com',
+    demo: 'https://mustapha-travels-0e23.onrender.com',
     repo: 'https://github.com/taph1/express_travels',
     description: {
       es: 'Web de una agencia de viajes. El servidor crea una página para cada destino a partir de un archivo JSON, con plantillas EJS, e incluye un panel para gestionar los destinos.',
