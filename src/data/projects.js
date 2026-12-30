@@ -2,6 +2,19 @@
 // To add a project: copy a block, change the text, and put a picture in public/projects/.
 const projects = [
   {
+    id: 'product-catalog',
+    title: 'Product Catalog',
+    image: '/projects/product-catalog.webp',
+    tech: ['Java', 'Spring Boot', 'JWT', 'JUnit', 'Docker'],
+    demo: 'https://product-catalog-api-m1cf.onrender.com',
+    repo: 'https://github.com/taph1/product-catalog-api',
+    description: {
+      es: 'Catálogo de productos con API REST y página web: búsqueda, filtros, inicio de sesión con JWT y un panel donde solo el administrador puede cambiar los productos. Incluye pruebas automáticas y documentación Swagger.',
+      en: 'Product catalog with a REST API and a web page: search, filters, JWT login, and a panel where only the administrator can change products. Includes automated tests and Swagger documentation.',
+      fr: "Catalogue de produits avec API REST et page web : recherche, filtres, connexion avec JWT et un panneau où seul l'administrateur peut modifier les produits. Comprend des tests automatisés et une documentation Swagger."
+    }
+  },
+  {
     id: 'express-travels',
     title: 'Express Travels',
     image: '/projects/express-travels.webp',
